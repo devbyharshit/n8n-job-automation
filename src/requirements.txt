@@ -1,0 +1,15 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Resume parsing dependencies
+pdfplumber==0.11.8
+python-multipart==0.0.6
+
+# Job scraping dependencies
+python-jobspy==1.1.82
+pandas==2.1.4
+
+# Google Sheets integration (optional)
+google-api-python-client==2.108.0
+google-auth==2.25.2

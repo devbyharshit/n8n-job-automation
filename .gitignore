@@ -1,0 +1,41 @@
+.git
+.slingshot
+n8n-auto-venv
+
+# Environment variables and secrets
+.env
+
+# Credentials and keys
+credentials.json
+service-account.json
+google-credentials.json
+*.pem
+*.key
+secrets.*
+*.secret
+
+# Docker volumes and data
+db_storage/
+redis_storage/
+n8n_storage/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
